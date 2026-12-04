@@ -183,7 +183,7 @@ final class Linkforge_Updater {
             'downloaded'      => 0,
             'last_updated'    => $remote['published_at'],
             'sections'        => [
-                'description'  => 'Enterprise-grade WordPress 404 management with async logging, multi-stage rerouting (Exact → Regex → Fuzzy → AI), and GDPR-compliant privacy-by-design.',
+                'description'  => '404 logging and redirects for WordPress: async logging, exact and regex rules, privacy-friendly IP hashing.',
                 'changelog'    => $remote['changelog'],
                 'support'      => 'Email: <a href="mailto:support@devdorado.com">support@devdorado.com</a><br>GitHub: <a href="https://github.com/' . self::GITHUB_REPO . '/issues">Issues</a>',
             ],

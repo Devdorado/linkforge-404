@@ -9,7 +9,7 @@ Stable tag: 1.0.0-beta
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Enterprise-grade 404 management with async logging, multi-stage rerouting, and GDPR-compliant privacy-by-design.
+404 logging and redirects for WordPress: async logging, exact and regex rules, privacy-friendly IP hashing.
 
 **⚠️ Beta:** This plugin is currently in active beta testing and being continuously improved. Feedback and bug reports are welcome at support@devdorado.com.
 

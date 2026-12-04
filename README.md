@@ -5,7 +5,7 @@
 <h1 align="center">LinkForge 404</h1>
 
 <p align="center">
-  <strong>Enterprise-grade WordPress 404 Management</strong><br>
+  <strong>404 logging and redirects for WordPress</strong><br>
   Built by <a href="https://devdorado.com">Devdorado</a>
 </p>
 

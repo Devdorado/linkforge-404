@@ -1,6 +1,6 @@
 {
     "name": "devdorado/linkforge-404",
-    "description": "Enterprise-grade WordPress 404 management with async logging, multi-stage rerouting, and GDPR-compliant privacy-by-design.",
+    "description": "404 logging and redirects for WordPress: async logging, exact and regex rules, privacy-friendly IP hashing.",
     "type": "wordpress-plugin",
     "license": "GPL-2.0-or-later",
     "authors": [
